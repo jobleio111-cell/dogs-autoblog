@@ -2344,3 +2344,6 @@
 [2026-12-06 19:16:52] [INFO] Topic selected: The Best Dog Breeds for Families with Kids
 [2026-12-06 19:16:52] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-06 22:22:28] [INFO] Topic selected: Understanding Your Dog's Body Language
+[2026-12-06 22:22:29] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
