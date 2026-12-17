@@ -2509,3 +2509,6 @@
 [2026-12-17 17:13:53] [INFO] Topic selected: 10 essential dog care tips every owner should know
 [2026-12-17 17:13:53] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-17 19:45:18] [INFO] Topic selected: Grooming Tips for Dogs: A Step-by-Step Guide
+[2026-12-17 19:45:18] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
