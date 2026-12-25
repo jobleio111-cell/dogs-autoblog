@@ -2626,3 +2626,6 @@
 [2026-12-25 14:45:29] [INFO] Topic selected: grooming tips for dogs: a step-by-step guide
 [2026-12-25 14:45:30] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2026-12-25 17:47:14] [INFO] Topic selected: must-have toys and accessories for your puppy
+[2026-12-25 17:47:14] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
