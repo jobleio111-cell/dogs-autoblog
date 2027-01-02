@@ -2746,3 +2746,6 @@
 [2027-01-02 14:27:09] [INFO] Topic selected: How to Handle Common Dog Behavior Problems
 [2027-01-02 14:27:09] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
 
+[2027-01-02 17:25:44] [INFO] Topic selected: Must-Have Toys and Accessories for Your Puppy
+[2027-01-02 17:25:44] [CRITICAL] Critical error in run_single_post: Groq API Error 404: {"error":{"message":"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}}
+
